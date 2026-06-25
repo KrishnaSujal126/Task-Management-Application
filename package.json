@@ -1,0 +1,14 @@
+{
+  "name": "task-management-application",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "install-all": "npm install --workspaces",
+    "start": "npm run start --workspaces",
+    "dev": "npm run dev --workspaces"
+  }
+}
